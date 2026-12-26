@@ -1,9 +1,23 @@
 {
- "v": "2.9",
- "file": "LoneStarHoldout-2.9.exe.gz",
- "sha256": "f3256bb5f312d9b651c5290883ffaf37651cb8232138792aefc89e3b3e0a649c",
- "size": 8646199,
+ "v": "3.0",
+ "file": "LoneStarHoldout-3.0.exe.gz",
+ "sha256": "056884e74d0aa9b1bec4e08a69342f7a43ac6954ccd36a900d5bc69348a4b0a3",
+ "size": 8654859,
  "log": [
+  {
+   "v": "3.0",
+   "date": "December 26, 2026",
+   "title": "Room to build",
+   "items": [
+    "Fixed: big buildings refused to go on clear land because \"something tall\" was in the way. That rule is gone. Poles, trees, rubble and leftovers are cleared when you build.",
+    "Troops and vehicles no longer cost anything per day. You pay once, when you call them.",
+    "Pick where troops land: any helipad, any base, or a spot on the ground. The game remembers your choice. Click a helipad to send new troops there.",
+    "Supplies have a \"deliver to\" picker right above the buy buttons.",
+    "11 new things to build: chain-link fence, concrete wall, concrete bunker, siren, water tower, fuel tank, ammo bunker, field kitchen, chapel tent, firing range and radio mast.",
+    "Special events: a downed pilot, a broken-down convoy, people cut off, a lost squad, a misplaced airdrop, a surplus sale, burglar alarms, thunderstorms, heavies, and people at your gate. Answer them or do not.",
+    "Events show at the top of the screen with the time left. Click one to look at it. Friends see them too."
+   ]
+  },
   {
    "v": "2.9",
    "date": "December 26, 2026",
