@@ -1,9 +1,25 @@
 {
- "v": "2.2",
- "file": "LoneStarHoldout-2.2.exe.gz",
- "sha256": "5de91d7f58363ee5cf41850a52d4c4d50987868b283343678be32f2a2afc0559",
- "size": 8584672,
+ "v": "2.3",
+ "file": "LoneStarHoldout-2.3.exe.gz",
+ "sha256": "c62843d8a9518d1e1152bc95e8705c274ad913e3c9ab10d8a70c05f5f06831dd",
+ "size": 8590232,
  "log": [
+  {
+   "v": "2.3",
+   "date": "December 26, 2026",
+   "title": "Let me out of this Humvee",
+   "items": [
+    "Fixed: a squad could get locked inside a friend's Humvee with no way out. They can always climb out now, even if you don't control the vehicle.",
+    "Squads stuck in a friend's vehicle in an old save climb out when the server opens.",
+    "Clicking a friend's vehicle no longer puts your squad in it. The friend has to share it with you first.",
+    "Panicking squads no longer jump into a friend's vehicle, and climbing out no longer kicks everyone else out too.",
+    "Fixed: driving with a friend's squad aboard could give their squad your orders.",
+    "Squads step out onto open ground, never inside a wall.",
+    "New zombie sounds. Every kind has its own voice, and they sound different when they wander, hunt, bite, eat and die.",
+    "Big hordes sound like a crowd now, not wind.",
+    "Fixed: a crash when you pressed a squad's button right after that squad died."
+   ]
+  },
   {
    "v": "2.2",
    "date": "December 26, 2026",
