@@ -1,9 +1,23 @@
 {
- "v": "2.8",
- "file": "LoneStarHoldout-2.8.exe.gz",
- "sha256": "c9d05dc278dc01270f1b172d8ab89e703f93e09bba4856a02c2a793fbc893902",
- "size": 8644107,
+ "v": "2.9",
+ "file": "LoneStarHoldout-2.9.exe.gz",
+ "sha256": "f3256bb5f312d9b651c5290883ffaf37651cb8232138792aefc89e3b3e0a649c",
+ "size": 8646199,
  "log": [
+  {
+   "v": "2.9",
+   "date": "December 26, 2026",
+   "title": "Ammo run",
+   "items": [
+    "Ammunition is cheaper: 50 crates for $400, it was 40 for $520. Squads and guns also get a bit more out of every crate.",
+    "Buy in bulk: pick x1, x2, x5 or x10 in the Supplies menu. One slip, one flight.",
+    "Ordering the same thing again raises the price much less than before.",
+    "Every base has room for more ammunition.",
+    "Move supplies between any two bases, outposts included: pick where from, where to, what and how much. A truck or squad carries it, in several trips if it has to, or a helicopter flies it over for $180.",
+    "Up to two nights a week are quiet now. The spotter tells you in the evening. Every seventh night is still the big one.",
+    "Fixed: in co-op, hauling between bases only worked for the host."
+   ]
+  },
   {
    "v": "2.8",
    "date": "December 26, 2026",
