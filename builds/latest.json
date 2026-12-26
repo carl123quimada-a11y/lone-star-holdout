@@ -1,9 +1,25 @@
 {
- "v": "2.5",
- "file": "LoneStarHoldout-2.5.exe.gz",
- "sha256": "f631fac6f50a06d8cbac74a698b2d9fb46900d924b181d36f44017c974adf670",
- "size": 8612525,
+ "v": "2.6",
+ "file": "LoneStarHoldout-2.6.exe.gz",
+ "sha256": "74404a5898e993eb37bcc6cbd9eb122a4ab995f9b713d024c433036612ce5bbf",
+ "size": 8621850,
  "log": [
+  {
+   "v": "2.6",
+   "date": "December 26, 2026",
+   "title": "Hits different",
+   "items": [
+    "Bullets are real shots now: tracers and dull rounds that fly, land and kick up dirt, sparks or splashes. Guns flash, throw brass and need reloading.",
+    "Every explosion is new. Mortar and artillery shells throw a column of dirt, rockets and wrecks burn, and close hits send bodies flying.",
+    "New animations: soldiers flinch, reload, look around and drag their wounded. Zombies flinch, limp and drop to their knees.",
+    "Nights get harder in a steady climb instead of a wall on day 7. Every seventh night is still a big one, and you hear about it in advance.",
+    "Better gear, in the Build menu: armor, optics, gun crews, stronger walls, trauma kits and vehicle plating, three grades each.",
+    "Squads and vehicles cost upkeep every day. If you can't pay, morale drops.",
+    "Raiders come around the weak side, take cover, throw firebombs, shoot at your guns and pull back when they are losing.",
+    "Morale matters more, and tired squads fight worse. Squads near the command post hold their ground instead of running.",
+    "Buildings no longer go through trees, poles and signs."
+   ]
+  },
   {
    "v": "2.5",
    "date": "December 26, 2026",
