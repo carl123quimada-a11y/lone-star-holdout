@@ -1,9 +1,25 @@
 {
- "v": "2.4",
- "file": "LoneStarHoldout-2.4.exe.gz",
- "sha256": "69d38d72cb82c6f9880fd99d54d11096cf603edeb7f62f880cf7feaf976fef98",
- "size": 8611201,
+ "v": "2.5",
+ "file": "LoneStarHoldout-2.5.exe.gz",
+ "sha256": "f631fac6f50a06d8cbac74a698b2d9fb46900d924b181d36f44017c974adf670",
+ "size": 8612525,
  "log": [
+  {
+   "v": "2.5",
+   "date": "December 26, 2026",
+   "title": "No more free lunch",
+   "items": [
+    "Fixed: a rocket team stopped firing when its first soldier went down. Anybody in the team can take the tube now.",
+    "Rocket teams pick the crowd instead of the nearest straggler, lead moving targets, hold fire if friends are too close, and use carbines up close.",
+    "Mortars do about half the damage they did. They fire slower, scatter more, wait for a crowd and use more ammunition. They cost $1,000 and reach from 30 to 120 m.",
+    "You see the real building before you place it. It turns red where it won't fit.",
+    "Turn what you build: press R, or the Turn it button. Shift+R turns it back.",
+    "Harder on every difficulty, Weekend drill too: bigger hordes, less money, bigger raids.",
+    "Less food, water, fuel and ammunition in houses, camps, cars and pallets. You also start with less.",
+    "Flying in the same supplies again on the same day costs 25% more each time. The price drops back over the day.",
+    "Trader prices went up a little."
+   ]
+  },
   {
    "v": "2.4",
    "date": "December 26, 2026",
