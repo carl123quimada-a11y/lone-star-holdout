@@ -1,9 +1,23 @@
 {
- "v": "2.7",
- "file": "LoneStarHoldout-2.7.exe.gz",
- "sha256": "1f3b8a0714a37dc188f250e8de07a62be501144aa05112e024fe02fcb2cf7661",
- "size": 8639728,
+ "v": "2.8",
+ "file": "LoneStarHoldout-2.8.exe.gz",
+ "sha256": "c9d05dc278dc01270f1b172d8ab89e703f93e09bba4856a02c2a793fbc893902",
+ "size": 8644107,
  "log": [
+  {
+   "v": "2.8",
+   "date": "December 26, 2026",
+   "title": "They wander",
+   "items": [
+    "Hordes no longer walk in a line. They spread out, stop, sway and catch up, and big ones split into groups that come in from several sides.",
+    "Infected chasing you fan out instead of queueing up behind each other.",
+    "Herds migrate between towns. The ones that leave are gone from that town, and the ones that arrive stay.",
+    "A herd bends toward gunfire, engines, lights at night and burning buildings. You can lure one away, or lead one home by accident.",
+    "Days are calmer: mostly strays and passing herds that have not noticed you. Make a lot of noise and that changes.",
+    "Night hordes come from where the infected are, and sometimes go for your loudest base. A quiet camp draws fewer, a loud one draws more.",
+    "After losing sight of you, they go back to the group they were walking with."
+   ]
+  },
   {
    "v": "2.7",
    "date": "December 26, 2026",
