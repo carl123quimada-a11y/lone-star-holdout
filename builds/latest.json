@@ -1,0 +1,54 @@
+{
+ "v": "2.2",
+ "file": "LoneStarHoldout-2.2.exe.gz",
+ "sha256": "5de91d7f58363ee5cf41850a52d4c4d50987868b283343678be32f2a2afc0559",
+ "size": 8584672,
+ "log": [
+  {
+   "v": "2.2",
+   "date": "December 26, 2026",
+   "title": "The launcher and accounts",
+   "items": [
+    "New launcher. It finds updates, installs them and restarts by itself.",
+    "The launcher and the game are one program, so they always update together.",
+    "Accounts: pick a username and get your own tag. No email or password.",
+    "A recovery key moves your account to another laptop.",
+    "This update log.",
+    "No internet? You can still play the version you have."
+   ]
+  },
+  {
+   "v": "2.1",
+   "date": "December 25, 2026",
+   "title": "Troops that actually show up",
+   "items": [
+    "Fixed: in free roam you could pay for a squad and get nobody.",
+    "Bought troops fly in by helicopter. Vehicles come slung underneath.",
+    "You sign a slip before any money is spent. You can turn that off in the menu.",
+    "Share, give or ask for troops. Both players have to say yes.",
+    "Every player has a color, on uniforms, tags, rings and the map.",
+    "Autosaves remember who owns what, who shares it and who is still in the air.",
+    "You can no longer command an offline friend's troops without their permission."
+   ]
+  },
+  {
+   "v": "2.0",
+   "date": "December 25, 2026",
+   "title": "Play from anywhere",
+   "items": [
+    "The game has its own window. No more browser tabs.",
+    "Friends can join from any network with one permanent code.",
+    "Friends keep their squads when they come back, even with a new callsign."
+   ]
+  },
+  {
+   "v": "1.0",
+   "date": "December 25, 2026",
+   "title": "First exe",
+   "items": [
+    "Your laptop is the server.",
+    "Autosaves go to a folder on your laptop, with backups."
+   ]
+  }
+ ]
+}
