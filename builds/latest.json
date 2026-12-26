@@ -1,9 +1,27 @@
 {
- "v": "2.6",
- "file": "LoneStarHoldout-2.6.exe.gz",
- "sha256": "74404a5898e993eb37bcc6cbd9eb122a4ab995f9b713d024c433036612ce5bbf",
- "size": 8621850,
+ "v": "2.7",
+ "file": "LoneStarHoldout-2.7.exe.gz",
+ "sha256": "1f3b8a0714a37dc188f250e8de07a62be501144aa05112e024fe02fcb2cf7661",
+ "size": 8639728,
  "log": [
+  {
+   "v": "2.7",
+   "date": "December 26, 2026",
+   "title": "Mine, yours, and the bank",
+   "items": [
+    "Co-op: everybody has their own money. Click the money panel to send some to a friend, or ask for some. They have to say yes.",
+    "Kills and searches pay whoever did them. Bases, towns and depots pay everybody who is playing. You only pay for your own people.",
+    "Supplies live at each base now, outposts included. Squads eat, drink and reload from the base they are standing at, and guns use the closest one.",
+    "Three new kinds of base: Firebase, Supply base and Field hospital. Each has its own strength, store size and perk.",
+    "Pick which base a supply flight lands at. Trucks, Humvees and APCs can haul between bases, once or nonstop.",
+    "Moving a group: everybody gets their own spot, armor in front, trucks behind, and they arrive together. You can turn that off.",
+    "Squads stay where you put them instead of running off to the nearest house as soon as it gets dark.",
+    "Send several squads at a house and the others search the houses next door. Send them to a trench and they spread along it.",
+    "Click anything to see its stats: bases, walls, guns, houses, cars, infected, and your friends' squads.",
+    "Engineers can take houses and other buildings apart for scrap money, or blow them up with ammunition.",
+    "Old saves work. Your supplies go to your main base. In old co-op saves the money is split evenly."
+   ]
+  },
   {
    "v": "2.6",
    "date": "December 26, 2026",
