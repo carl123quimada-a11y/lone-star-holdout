@@ -1,9 +1,27 @@
 {
- "v": "2.3",
- "file": "LoneStarHoldout-2.3.exe.gz",
- "sha256": "c62843d8a9518d1e1152bc95e8705c274ad913e3c9ab10d8a70c05f5f06831dd",
- "size": 8590232,
+ "v": "2.4",
+ "file": "LoneStarHoldout-2.4.exe.gz",
+ "sha256": "69d38d72cb82c6f9880fd99d54d11096cf603edeb7f62f880cf7feaf976fef98",
+ "size": 8611201,
  "log": [
+  {
+   "v": "2.4",
+   "date": "December 26, 2026",
+   "title": "They are people",
+   "items": [
+    "Soldiers can go down bleeding instead of dying on the spot. Their squad drags them along and patches them up, and medics are three times faster.",
+    "Morale. Lost friends, hunger, no sleep and bad nights wear a squad down. They shoot worse, then refuse to go in, then run. Food, sleep and time at the base bring it back.",
+    "Every soldier has a name, a hometown, a skill and a habit. Hover the squares on a squad's card, or press P for the new People list.",
+    "The memorial wall keeps the name of everyone you lose.",
+    "People you rescue now live at your base. Put them to work farming, cooking, fixing or training to join a squad. They need beds and food, and one of them might be hiding a bite.",
+    "Vehicles break: flat tires, dead engines, smashed windshields. Engineers, a mechanic or a motor pool fix them.",
+    "The power goes out after about a week, then the water. A generator keeps lights and fridges going, but it burns fuel and the infected hear it.",
+    "Seasons, six days each. Winter freezes people who sleep outside and stops the gardens. Summer makes everyone thirsty.",
+    "Other people: raiders who want your food, traders, and New Providence, a town that does not trust the Army yet.",
+    "New buildings: shelter tents, generator and memorial wall.",
+    "Fixed: a destroyed machine gun nest, watchtower or mortar left an invisible block behind that could crash the game later."
+   ]
+  },
   {
    "v": "2.3",
    "date": "December 26, 2026",
