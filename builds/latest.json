@@ -1,9 +1,26 @@
 {
- "v": "3.1",
- "file": "LoneStarHoldout-3.1.exe.gz",
- "sha256": "96c615f362b5dce5640a36869cc56528552ac1d5718aa69ae6ea352929af03a0",
- "size": 8685726,
+ "v": "3.2",
+ "file": "LoneStarHoldout-3.2.exe.gz",
+ "sha256": "5b03d1088bd72d35b10a6976485064bd6358c79089f66b99b450cdeb536ad093",
+ "size": 8666459,
  "log": [
+  {
+   "v": "3.2",
+   "date": "December 27, 2026",
+   "title": "A proper coat of paint",
+   "items": [
+    "New loading screen with a progress bar and gameplay tips, and a new launcher to match.",
+    "New title screen. Continue is the big button on top, with the day, kills, money and when you last saved.",
+    "New deployment is easier to read: three ways to play with pictures, four difficulties in order.",
+    "The landing map suggests three spots, from quiet to asking for it, and says how dangerous any spot is.",
+    "Everything you need to watch is in one bar along the top: money, squads, vehicles, supplies, time and speed. Point at any of it for an explanation.",
+    "The buttons on the left have names now. Long windows like Build and Supplies have buttons that jump to each section.",
+    "Order buttons have pictures, shortcut keys and an explanation when you point at them.",
+    "Click a warning icon and it takes you to the problem, or picks the squad that has it.",
+    "Settings are sorted, with volume steps and an interface size from small to huge.",
+    "Windows no longer cover each other, also on small screens."
+   ]
+  },
   {
    "v": "3.1",
    "date": "December 27, 2026",
