@@ -1,9 +1,25 @@
 {
- "v": "3.2",
- "file": "LoneStarHoldout-3.2.exe.gz",
- "sha256": "5b03d1088bd72d35b10a6976485064bd6358c79089f66b99b450cdeb536ad093",
- "size": 8666459,
+ "v": "3.3",
+ "file": "LoneStarHoldout-3.3.exe.gz",
+ "sha256": "0c613dbb0b867d1bc54a730295ea44d3383b6f4ef6b2fcaf03e6092887b0d6e7",
+ "size": 8708435,
  "log": [
+  {
+   "v": "3.3",
+   "date": "December 27, 2026",
+   "title": "D-Day",
+   "items": [
+    "New mode: D-Day. You launch from an aircraft carrier and hold five strongholds that are already standing: beachhead, port, airfield, hospital and radio station.",
+    "Every stronghold gives you something, and you lose it when it falls. Engineers can take one back by building any base there.",
+    "Weekend drill ends when all five are gone. Activated ends at four, the two hardest at three. Hold until the last morning to win.",
+    "Little Birds. Pick a squad on the carrier, right-click where they should go, and one flies them in, rooftops included.",
+    "Gunship Little Birds circle where you send them with a minigun and rockets, go home to rearm, and come back by themselves.",
+    "Little Birds work in campaign, free roam and sandbox too. They live on helipads.",
+    "Vehicles in D-Day come ashore by landing craft, as long as you hold the beach or the port.",
+    "The five strongholds sit along the top of the screen. Click one to look, right-click to send whoever you picked.",
+    "D-Day works in co-op, and the transports on the carrier belong to everybody."
+   ]
+  },
   {
    "v": "3.2",
    "date": "December 27, 2026",
