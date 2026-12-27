@@ -1,9 +1,25 @@
 {
- "v": "3.0",
- "file": "LoneStarHoldout-3.0.exe.gz",
- "sha256": "056884e74d0aa9b1bec4e08a69342f7a43ac6954ccd36a900d5bc69348a4b0a3",
- "size": 8654859,
+ "v": "3.1",
+ "file": "LoneStarHoldout-3.1.exe.gz",
+ "sha256": "96c615f362b5dce5640a36869cc56528552ac1d5718aa69ae6ea352929af03a0",
+ "size": 8685726,
  "log": [
+  {
+   "v": "3.1",
+   "date": "December 27, 2026",
+   "title": "Sharper, looser, louder",
+   "items": [
+    "New controls: left button picks, right button orders. Hold the right button and pull to choose which way they face, or hold it still for the full list. The old way is in the menu under Mouse.",
+    "Squads move like people. Everybody has his own pace, spacing and habits, follows the trail around corners, and steps back from teeth. Formations: loose, line, single file, tight. \"Go quietly\" makes them harder to notice.",
+    "Smoother animation: movements blend into each other, feet match the ground, and there are new idle, crouching and carrying moves.",
+    "New picture: detailed soldiers, infected, vehicles, cars and trees, real shadows, soft corner shading and light you can see in the air. Prefer the old look? Menu, Picture, classic pixels.",
+    "Slow laptop? Light effects turn themselves down, or switch them off in the menu.",
+    "New infected: heavies, turned soldiers in armor, lurkers that keep quiet, and burnt ones that fire does not stop. Road crews, patients and deputies among the walkers. Brutes are butchers now, and a little weaker.",
+    "More hordes, a little smaller each. Normal gives you a fairer chance.",
+    "Air support has 11 choices: flare, smoke, mortars, 155s, rockets, miniguns, A-10, napalm, 500 lb bomb, gunship and air assault. You get a warning if your own squads are in the way.",
+    "Lower prices: supplies about 35% cheaper, troops, vehicles and buildings about 15%."
+   ]
+  },
   {
    "v": "3.0",
    "date": "December 26, 2026",
