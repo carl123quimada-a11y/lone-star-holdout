@@ -1,9 +1,23 @@
 {
- "v": "3.5",
- "file": "LoneStarHoldout-3.5.exe.gz",
- "sha256": "a8c4d3ccf0195bad3824dd12163e450fbcc68f3ec3f4d3444df4a0e513255947",
- "size": 8722585,
+ "v": "3.6",
+ "file": "LoneStarHoldout-3.6.exe.gz",
+ "sha256": "abca2ac307f5cb47cfde0581f2acf0bb343339c51623bf60f3ddb2b6ae9892ee",
+ "size": 8729107,
  "log": [
+  {
+   "v": "3.6",
+   "date": "December 28, 2026",
+   "title": "Rounds away",
+   "items": [
+    "Fixed the big one: since 3.5 every shell, rocket and bomb hung in the air and never came down. Mortars, the 155s, bombs, napalm, rocket runs, the gunship, smoke and flares all work again, and so do tank guns, mortar pits and rocket teams.",
+    "Air support follows the crowd you aimed at until it lands, and never moves onto your own people. The A-10 hits brutes much harder.",
+    "Little Birds and gunships can live on a helipad. Pick one on the purchase slip, or press Move to a helipad on one you already have. In D-Day every helipad is one more place for a helicopter.",
+    "Chinooks take vehicles to any base, helipad or not. Pick the vehicle and press Fly to a base.",
+    "Resupply every base at once, under Supplies (G): ammunition, food and water, or everything. The emptiest base goes first if you are short on money.",
+    "Sharing with three or four players: requests no longer run off the top of the screen, there is a Share with everybody, you can stop sharing with one person and keep the others, and there is no limit of eight squads any more. Squads show the color of everybody who commands them.",
+    "D-Day attacks take turns, so the radio station and the rest all get their share."
+   ]
+  },
   {
    "v": "3.5",
    "date": "December 28, 2026",
