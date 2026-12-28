@@ -1,9 +1,24 @@
 {
- "v": "3.6.1",
- "file": "LoneStarHoldout-3.6.1.exe.gz",
- "sha256": "7ed3c6540c174b443c7a6cefe2e66cd3bdf36aed81fc6b0648432746f72400f0",
- "size": 8729798,
+ "v": "3.6.2",
+ "file": "LoneStarHoldout-3.6.2.exe.gz",
+ "sha256": "228243ef90a6ad4aa63958951852c2469ce7c37728a9ed75decdf92a2698babb",
+ "size": 8731068,
  "log": [
+  {
+   "v": "3.6.2",
+   "date": "December 28, 2026",
+   "title": "Bug hunt, part two",
+   "items": [
+    "D-Day: all six tiles at the top now fit at every window size. On smaller screens the radio station used to disappear behind the clock, and in co-op the first tile sat on top of the player list.",
+    "Fixed: a survivor who turned while hiding a bite could trip up the whole survivor system for a moment.",
+    "Fixed: U unloads the vehicle you picked again. With nothing to unload it still opens Upgrades.",
+    "Fixed: number groups are remembered after loading, and no longer point at squads from another game.",
+    "Co-op: if somebody ever ends up seeing different buildings than the host, their game notices and puts itself right.",
+    "If something does go wrong in the middle of a game, it keeps drawing and saving instead of freezing.",
+    "Engineers shout before they blow up a building. They always should have.",
+    "The command post no longer claims that losing it loses the county. You can start again somewhere else."
+   ]
+  },
   {
    "v": "3.6.1",
    "date": "December 28, 2026",
