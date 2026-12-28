@@ -1,9 +1,23 @@
 {
- "v": "3.6",
- "file": "LoneStarHoldout-3.6.exe.gz",
- "sha256": "abca2ac307f5cb47cfde0581f2acf0bb343339c51623bf60f3ddb2b6ae9892ee",
- "size": 8729107,
+ "v": "3.6.1",
+ "file": "LoneStarHoldout-3.6.1.exe.gz",
+ "sha256": "7ed3c6540c174b443c7a6cefe2e66cd3bdf36aed81fc6b0648432746f72400f0",
+ "size": 8729798,
  "log": [
+  {
+   "v": "3.6.1",
+   "date": "December 28, 2026",
+   "title": "Bug hunt",
+   "items": [
+    "Fixed, in every mode: infected who chased you, lost you and went back to their horde could vanish for good while still being counted as alive. Hordes now arrive with everybody they set out with, so expect more of them at your walls.",
+    "Fixed: loading a save reset the wait on air support, healed brutes you had already hurt, and made part of a horde forget it was attacking.",
+    "Fixed: a motor pool farther from a base repaired vehicles but never gave them ammunition or tank shells back.",
+    "Fixed: the game could stumble when a Humvee or truck was wrecked in the middle of running somebody over.",
+    "Fixed: a squad could climb into a vehicle a Chinook was already carrying off, and get lost with it.",
+    "Fixed: squads that were gone could stay selected.",
+    "Bug fix updates get a third number from now on, like this one."
+   ]
+  },
   {
    "v": "3.6",
    "date": "December 28, 2026",
