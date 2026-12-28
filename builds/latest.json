@@ -1,9 +1,25 @@
 {
- "v": "3.4",
- "file": "LoneStarHoldout-3.4.exe.gz",
- "sha256": "fe8ddd836cc7b646928e54980f34a41216aa76b5348da4d398e9e3d450a6a5d8",
- "size": 8715907,
+ "v": "3.5",
+ "file": "LoneStarHoldout-3.5.exe.gz",
+ "sha256": "a8c4d3ccf0195bad3824dd12163e450fbcc68f3ec3f4d3444df4a0e513255947",
+ "size": 8722585,
  "log": [
+  {
+   "v": "3.5",
+   "date": "December 28, 2026",
+   "title": "Chinooks",
+   "items": [
+    "Helipads work in D-Day. Pick where new troops land under Troops (R), or on the purchase slip, and they fly straight there and spread out along the walls. Before, everybody ended up on the carrier no matter what you picked.",
+    "Chinooks carry vehicles, the Abrams included. Buy one with a helipad picked and it arrives under the hook.",
+    "New Fly to helipad button for squads and vehicles you already have, in every mode. You can also click a helipad and have whoever you picked flown there.",
+    "A helipad you finish building becomes the place new troops and vehicles land, until you pick another.",
+    "The carrier has its own tile next to the strongholds. Click it or press K to go there, and once more to pick everybody on deck.",
+    "D-Day attacks go for one stronghold at a time for the first three days, with more of them in it. Every three days after that they can go for one more at once.",
+    "From day three they come at a stronghold from more than one side.",
+    "Fixed: attacks could dry up after a stronghold was lost.",
+    "Fixed: picking a base instead of a helipad as the landing place could be refused."
+   ]
+  },
   {
    "v": "3.4",
    "date": "December 28, 2026",
