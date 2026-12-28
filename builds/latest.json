@@ -1,9 +1,28 @@
 {
- "v": "3.3",
- "file": "LoneStarHoldout-3.3.exe.gz",
- "sha256": "0c613dbb0b867d1bc54a730295ea44d3383b6f4ef6b2fcaf03e6092887b0d6e7",
- "size": 8708435,
+ "v": "3.4",
+ "file": "LoneStarHoldout-3.4.exe.gz",
+ "sha256": "fe8ddd836cc7b646928e54980f34a41216aa76b5348da4d398e9e3d450a6a5d8",
+ "size": 8715907,
  "log": [
+  {
+   "v": "3.4",
+   "date": "December 28, 2026",
+   "title": "No last day",
+   "items": [
+    "D-Day is endless now. There is no last morning: every night is worse than the one before, and it ends when your last stronghold falls. The game keeps your best run on each difficulty.",
+    "Every night you hold pays out, and pays more the longer you last. Kill money grows slower than the hordes do, so spend it well. The hours after sunrise are quiet enough to rebuild.",
+    "Every fifth night they come for every stronghold at once.",
+    "Upgrades have their own button (U). In D-Day they keep going past grade three, and there are six new ones: better ammunition, more bunks, salvage crews, a second supply ship, fire control and a bigger deck crew.",
+    "New troops, unlocked by nights you survive: Breachers with riot shields, Grenadiers, Rangers, a .50 cal heavy gun team and a Bomb suit team. They join campaign and free roam too.",
+    "New Bradley with a 25 mm chain gun, and the Apache with a 30 mm and sixteen rockets.",
+    "Squads sent to a stronghold spread out along the walls and move to the side that is being hit, instead of standing in one corner.",
+    "Gunships sent to a stronghold fly out and meet the horde. Before, they circled inside the walls and hit almost nothing.",
+    "In D-Day the infected tear down a stronghold nobody is defending, and then walk on to the next one.",
+    "Strongholds only turn red for a real attack. A handful of strays no longer sets them off.",
+    "The build panel folds away while you place something, so you can see the ground under it.",
+    "D-Day starts with less money, and each stronghold has room for one barracks."
+   ]
+  },
   {
    "v": "3.3",
    "date": "December 27, 2026",
