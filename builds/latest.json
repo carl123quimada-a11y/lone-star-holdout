@@ -1,9 +1,26 @@
 {
- "v": "3.6.2",
- "file": "LoneStarHoldout-3.6.2.exe.gz",
- "sha256": "228243ef90a6ad4aa63958951852c2469ce7c37728a9ed75decdf92a2698babb",
- "size": 8731068,
+ "v": "3.7",
+ "file": "LoneStarHoldout-3.7.exe.gz",
+ "sha256": "fedb5b3e2f8afdaf43d83ef49646de4fc50e3c2d929e7644d0a9ca9015331353",
+ "size": 8732664,
  "log": [
+  {
+   "v": "3.7",
+   "date": "December 30, 2026",
+   "title": "Loud bases, smarter dead, more to build",
+   "items": [
+    "Squads stay in formation. Ammunition, food and water are run out to them from any base within 120 m.",
+    "If they do have to go and fetch something, they walk back to the exact spot, facing the same way.",
+    "Every squad and gun uses the closest base that actually has what it needs. An empty outpost no longer blocks them.",
+    "Hordes go for noise: gunfire, sirens, generators, engines, helicopters and lights. Click a base to see how loud it is. Quiet bases still get visits.",
+    "From day 3 on, a big horde can split and hit two bases at once.",
+    "The infected find the bridge now. They no longer pile up at the river.",
+    "New infected AI: they surround you instead of queueing, spread along your walls, rush any hole, smell blood, pass it on with a moan, and search the way you ran.",
+    "Screamers hang back and call the rest. Lurkers wait in the dark until you are busy, and back off when hurt.",
+    "Houses that come down are cleared away after a few seconds, and you can build on the lot.",
+    "12 new things to build: steel wall, sharpened stakes, buried charge, grenade launcher post, flame post, gun tower, searchlight tower, bunkhouse, supply point, workshop, greenhouse and solar array."
+   ]
+  },
   {
    "v": "3.6.2",
    "date": "December 28, 2026",
