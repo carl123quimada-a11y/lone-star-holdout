@@ -1,9 +1,25 @@
 {
- "v": "3.7",
- "file": "LoneStarHoldout-3.7.exe.gz",
- "sha256": "fedb5b3e2f8afdaf43d83ef49646de4fc50e3c2d929e7644d0a9ca9015331353",
- "size": 8732664,
+ "v": "3.8",
+ "file": "LoneStarHoldout-3.8.exe.gz",
+ "sha256": "d2ec3a4f8642627b5d27b73283f7f2652d5e2da21344d3f87d6e2269838f5b24",
+ "size": 8752631,
  "log": [
+  {
+   "v": "3.8",
+   "date": "December 30, 2026",
+   "title": "They are walking in from other countries",
+   "items": [
+    "Migrations: from day 3 on, columns walk in from Mexico, Guatemala, Cuba, Canada, Brazil and Colombia. The radio tells you hours ahead, and the card at the top shows where they are heading.",
+    "They follow noise. Quiet bases get walked past. Loud ones do not. From day 5 some migrations are huge, over a thousand later on.",
+    "Towns that are not clear get taken over. Whoever did not turn off to your base moves in, and streets you already cleared fill up again. Finish a town and it stays yours.",
+    "Cities are much harder: close to twice as many infected, tougher ones, and if you fight in one spot too long the blocks around you all come at once. Clearing one now pays $12,000.",
+    "Nests: a city starts with five, and migrations can plant more. They keep breeding, and the town is not clear until they are gone. Send a squad inside for half a minute, take the building down, or shell it. They are dark stars on the map.",
+    "Eight new infected: Drifters, Climbers that go over sandbags, HESCO and fences, Spitters that hit you over walls, the Drowned who walk through the river, Frozen ones, Pack leaders, Hybrids where two migrations share a town, and the Colossus.",
+    "Eleven new random events, and events come more often: bombing runs, solar storms, volunteers, fever, rats, a prepper bunker, blood moons, dead calm, bounties, hunting packs and fog banks.",
+    "Hordes grow with every migration that arrives.",
+    "Click any new infected to read what it does and what stops it."
+   ]
+  },
   {
    "v": "3.7",
    "date": "December 30, 2026",
