@@ -1,9 +1,26 @@
 {
- "v": "3.8",
- "file": "LoneStarHoldout-3.8.exe.gz",
- "sha256": "d2ec3a4f8642627b5d27b73283f7f2652d5e2da21344d3f87d6e2269838f5b24",
- "size": 8752631,
+ "v": "5.0",
+ "file": "LoneStarHoldout-5.0.exe.gz",
+ "sha256": "05c17a2ccc2a8837b4db078ba2b417374f75a412da6572edda54587c8a93681a",
+ "size": 36719366,
  "log": [
+  {
+   "v": "5.0",
+   "date": "December 30, 2026",
+   "title": "Everything rebuilt",
+   "items": [
+    "New models for everything: soldiers, infected, raiders, vehicles, aircraft, houses, shops, towers, bases, farms, trees and grass. Soldiers and infected move with recorded human motion.",
+    "Seasons you can see. Leaves turn and fall, winter brings snow on roofs and streets, and spring brings it all back.",
+    "New fire, smoke, explosions, muzzle flashes, blood and flying debris.",
+    "D-Day has a new map: one long strip of land with sea on three sides, cut into 24 squares. The infected hold all of it. Take the beachhead, push north through five strongholds, then keep them. D-Day saves from before keep the old map.",
+    "Take a stronghold and engineers dig it in for you. Clear a square and stay a moment and it is yours, and it pays. Leave it empty and they walk back in.",
+    "Campaign is now Objectives: one main order at a time with a deadline, two smaller jobs on the side, and the city at the end. Finishing pays and brings free troops. Miss three deadlines and you lose your command.",
+    "The infected are smarter about explosions. A few go and look, the rest stay put, groups under fire spread out, and if you shell the same place again and again they come looking for you.",
+    "Runs lighter: about a fifth of the triangles in a busy city, far less graphics memory, and streets load without the hitch. The first start of 5.0 takes a little longer, because pictures are prepared once.",
+    "Cranes, Ferris wheels and wind turbines have their missing parts back.",
+    "Friends who join you load the new models from their own copy of the game, not over your internet."
+   ]
+  },
   {
    "v": "3.8",
    "date": "December 30, 2026",
